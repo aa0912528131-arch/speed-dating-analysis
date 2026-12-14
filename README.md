@@ -20,7 +20,10 @@ This dataset comes from the Columbia Speed Dating Experiment (`Speed Dating Data
 
 ### Figure 1. Mutual attribute score and match correlation
 ![Mutual Attribute Score vs. Match Correlation](match_corr.png)
-> Attractiveness leads slightly ($r = 0.378$), but Fun and Shared Interests follow closely, proving it is not the sole dominant factor.
+
+Attractiveness leads slightly ($r = 0.378$), but Fun and Shared Interests follow closely, proving it is not the sole dominant factor.
 
 
 ![Figure 2](trait_scatter.png)
+
+Attractiveness (r=0.486,0.378), Fun, and Shared Interests form a top cluster, confirming attractiveness is not the sole dominant factor.
